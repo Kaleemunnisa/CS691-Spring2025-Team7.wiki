@@ -42,7 +42,7 @@
       <div class="feature">
         <h3>Pavan Ganeshreddy Yeruva</h3>
         <p>DevOps & Security Engineer</p>
-        <p>py40786n@pace.edu | @gmail.com</p>
+        <p>py40786n@pace.edu | Yeruvapavanganeshms@gmail.com</p>
       </div>
     </div>
   </section>
