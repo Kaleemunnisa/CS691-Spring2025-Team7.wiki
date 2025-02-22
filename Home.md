@@ -8,7 +8,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Lumina - Live Mental Health Support</title>
+  <title>Lumina Wiki - Live Mental Health Support Network</title>
   <style>
     body {
       font-family: Arial, sans-serif;
@@ -75,46 +75,95 @@
 </head>
 <body>
   <header>
-    <h1>Lumina</h1>
-    <p>Lighting the Path to Emotional Wellness</p>
+    <h1>Lumina Wiki</h1>
+    <p>Live Mental Health Support Network</p>
   </header>
 
   <section id="about">
     <h2>About Lumina</h2>
     <p>
-      Lumina is a live mental health support network that connects you with trained volunteers and peers in real-time. 
-      Whether you need someone to listen, advice, or just a moment of calm, we're here for you—24/7.
+      Lumina is a live mental health support network that connects individuals with trained volunteers and peers in real-time. 
+      Whether you need someone to listen to, advice, or just a moment of calm, we're here for you—24/7.
     </p>
   </section>
 
-  <section id="features">
-    <h2>Why Choose Lumina?</h2>
+  <section id="team">
+    <h2>Team Members</h2>
     <div class="features">
-      <div class="feature">
-        <h3>Real-Time Support</h3>
-        <p>Connect instantly with trained volunteers via chat or voice call.</p>
+            <div class="feature">
+        <h3>Snehanjani Pati</h3>
+        <p>Team Leader / Firebase Admin/ Backend developer</p>
       </div>
       <div class="feature">
-        <h3>Anonymous & Safe</h3>
-        <p>Share your thoughts without judgment or fear of stigma.</p>
+        <h3>Sravya Vemireddy</h3>
+        <p>Frontend Developer</p>
       </div>
       <div class="feature">
-        <h3>AI Safety Net</h3>
-        <p>Our AI ensures a safe environment and escalates high-risk situations.</p>
+        <h3>Sireesha Gangarapu</h3>
+        <p>Backend Developer</p>
+      </div>
+      <div class="feature">
+        <h3>Pravallika Challa</h3>
+        <p>AI Engineer</p>
+      </div>
+      <div class="feature">
+        <h3>Pavan Ganeshreddy Yeruva</h3>
+        <p>DevOps & Security Engineer</p>
       </div>
     </div>
   </section>
 
-  <section id="cta">
-    <h2>Join Lumina Today</h2>
-    <p>Be part of a community that cares. Whether you need support or want to help others, Lumina is here for you.</p>
-    <button style="padding: 10px 20px; font-size: 1rem; background: #ff9a9e; color: white; border: none; border-radius: 5px; cursor: pointer;">
-      Get Started
-    </button>
+  <section id="design">
+    <h2>Project Design</h2>
+    <p>
+      The final design was created using Figma, incorporating feedback from all team members. 
+      The design emphasizes a clean, calming interface with intuitive navigation to ensure a positive user experience.
+    </p>
+    <p><a href="#">View Final Design on Figma</a> | <a href="#">Download Design Assets</a></p>
+  </section>
+
+  <section id="tools">
+    <h2>Languages and Tools</h2>
+    <div class="features">
+      <div class="feature">
+        <h3>Programming Languages</h3>
+        <p>HTML5, CSS, JavaScript, React, Node.js, Python, Flask</p>
+      </div>
+      <div class="feature">
+        <h3>Algorithms</h3>
+        <p>TensorFlow, Keras</p>
+      </div>
+      <div class="feature">
+        <h3>Databases</h3>
+        <p>Firebase</p>
+      </div>
+      <div class="feature">
+        <h3>Tools</h3>
+        <p>Figma, VSCode, GitHub, Docker, Jira, Insomnia</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="artifacts">
+    <h2>Final Application Artifacts</h2>
+    <div class="features">
+      <div class="feature">
+        <h3>MVP Video</h3>
+        <p><a href="#">Watch Demo</a> | <a href="#">Download Video</a></p>
+      </div>
+      <div class="feature">
+        <h3>Manuals</h3>
+        <p><a href="#">Installation Manual</a> | <a href="#">User Manual</a></p>
+      </div>
+      <div class="feature">
+        <h3>Technical Paper</h3>
+        <p><a href="#">View as PDF</a> | <a href="#">Download as Word</a></p>
+      </div>
+    </div>
   </section>
 
   <footer>
-    <p>&copy; 2023 Lumina. All rights reserved.</p>
+    <p>&copy; 2025 Lumina. All rights reserved.</p>
     <p><a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
   </footer>
 </body>
