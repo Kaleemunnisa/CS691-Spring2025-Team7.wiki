@@ -2,7 +2,9 @@
 -------
  ## LUMINA Your beacon of hope and support
 ### Overview
-  </style>
+_Lumina_ is a live mental health support network that connects individuals with trained volunteers and peers in real-time. The platform provides immediate, judgment-free emotional support through chat or voice calls, reducing the need for long wait times or expensive therapy sessions. Lumina is designed for anyone feeling overwhelmed, isolated, or in need of a listening ear—whether they're dealing with stress, anxiety, or loneliness.
+
+The application uses AI moderation to ensure a safe environment and escalates high-risk situations to professionals when necessary. By combining human empathy with technology, Lumina aims to make mental health support accessible, immediate, and stigma-free.
 </head>
 <body>
   <header>
