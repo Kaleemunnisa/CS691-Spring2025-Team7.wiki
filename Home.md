@@ -10,7 +10,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Lumina - Live Mental Health Support</title>
   <style>
-    /* Basic Styling */
     body {
       font-family: Arial, sans-serif;
       margin: 0;
@@ -75,13 +74,11 @@
   </style>
 </head>
 <body>
-  <!-- Header Section -->
   <header>
     <h1>Lumina</h1>
     <p>Lighting the Path to Emotional Wellness</p>
   </header>
 
-  <!-- About Section -->
   <section id="about">
     <h2>About Lumina</h2>
     <p>
@@ -90,7 +87,6 @@
     </p>
   </section>
 
-  <!-- Features Section -->
   <section id="features">
     <h2>Why Choose Lumina?</h2>
     <div class="features">
@@ -109,7 +105,6 @@
     </div>
   </section>
 
-  <!-- Call to Action Section -->
   <section id="cta">
     <h2>Join Lumina Today</h2>
     <p>Be part of a community that cares. Whether you need support or want to help others, Lumina is here for you.</p>
@@ -118,7 +113,6 @@
     </button>
   </section>
 
-  <!-- Footer Section -->
   <footer>
     <p>&copy; 2023 Lumina. All rights reserved.</p>
     <p><a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
