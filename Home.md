@@ -1,11 +1,10 @@
-# Pace University Capstone Project Team 7
+# LUMINA Wiki- Pace University Capstone Project Team 7
 -------
  ## LUMINA Your beacon of hope and support
-### Project Discription
 </head>
 <body>
   <header>
-    <h1>Lumina Wiki</h1>
+    <h1>Project Description</h1>
     <p>Live Mental Health Support Network</p>
         Lumina is a live mental health support network that connects individuals with trained volunteers and peers in real time. 
       The platform provides immediate, judgment-free emotional support through chat or voice calls, reducing the need for long wait times or expensive therapy sessions. 
