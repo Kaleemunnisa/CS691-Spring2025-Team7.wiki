@@ -15,16 +15,87 @@
       By combining human empathy with technology, Lumina aims to make mental health support accessible, immediate, and stigma-free.
     </p>
   </section>
-### Team Members
+<style>
+  .team-members {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin-top: 20px;
+  }
 
-<div class="team-members">
-  <div class="member">
-    <img src="https://github.com/Kaleemunnisa/CS691-Spring2025-Team7/raw/main/Assests/snehanjani.jpg" alt="Snehanjani Pati">
-    <h3>Snehanjani Pati</h3>
-    <p><strong>Role</strong>: Team Leader / Firebase Admin / Backend Developer</p>
-    <p><strong>Email</strong>: sp16045n@pace.edu | snehanjanipati123@gmail.com</p>
+  .member {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    width: 30%;
+    margin: 10px;
+    text-align: center;
+  }
+
+  .member img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+  }
+
+  .member h3 {
+    font-size: 1.5rem;
+    margin: 0 0 10px;
+  }
+
+  .member p {
+    font-size: 1rem;
+    color: #666;
+    margin: 5px 0;
+  }
+</style>
+
+<section id="team">
+  <h2>Team Members</h2>
+  <div class="team-members">
+    <!-- Snehanjani Pati -->
+    <div class="member">
+      <img src="https://github.com/kaleemunnisa/CS691-Spring2025-Team7/raw/main/Assests/snehanjaniPati.jpg" alt="Snehanjani Pati">
+      <h3>Snehanjani Pati</h3>
+      <p><strong>Role</strong>: Team Leader / Firebase Admin / Backend Developer</p>
+      <p><strong>Email</strong>: sp16045n@pace.edu | snehanjanipati123@gmail.com</p>
+    </div>
+
+    <!-- Sravya Vemireddy -->
+    <div class="member">
+      <img src="https://github.com/kaleemunnisa/CS691-Spring2025-Team7/SravyaVemireddy.jpg" alt="Sravya Vemireddy">
+      <h3>Sravya Vemireddy</h3>
+      <p><strong>Role</strong>: Frontend Developer</p>
+      <p><strong>Email</strong>: sv65573n@pace.edu | @gmail.com</p>
+    </div>
+
+    <!-- Sireesha Gangarapu -->
+    <div class="member">
+      <img src="https://github.com/kaleemunnisa/CS691-Spring2025-Team7/SireeshaGangarapu.jpg" alt="Sireesha Gangarapu">
+      <h3>Sireesha Gangarapu</h3>
+      <p><strong>Role</strong>: Backend Developer</p>
+      <p><strong>Email</strong>: sg48113n@pace.edu | sireeshag2.cs@gmail.com</p>
+    </div>
+
+    <!-- Pravallika Challa -->
+    <div class="member">
+      <img src="https://github.com/kaleemunnisa/CS691-Spring2025-Team7/PravallikaChalla.jpg" alt="Pravallika Challa">
+      <h3>Pravallika Challa</h3>
+      <p><strong>Role</strong>: AI Engineer</p>
+      <p><strong>Email</strong>: pc94436n@pace.edu | pravallikachalla26@gmail.com</p>
+    </div>
+
+    <!-- Pavan Ganeshreddy Yeruva -->
+    <div class="member">
+      <img src="https://github.com/kaleemunnisa/CS691-Spring2025-Team7/PavanGaneshreddyYeruva.jpg" alt="Pavan Ganeshreddy Yeruva">
+      <h3>Pavan Ganeshreddy Yeruva</h3>
+      <p><strong>Role</strong>: DevOps & Security Engineer</p>
+      <p><strong>Email</strong>: py40786n@pace.edu | Yeruvapavanganeshms@gmail.com</p>
+    </div>
   </div>
-</div>
+</section>
   <section id="team">
     <h2>Team Members</h2>
     <div class="features">
