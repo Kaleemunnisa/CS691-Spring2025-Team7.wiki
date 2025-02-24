@@ -15,7 +15,16 @@
       By combining human empathy with technology, Lumina aims to make mental health support accessible, immediate, and stigma-free.
     </p>
   </section>
+### Team Members
 
+<div class="team-members">
+  <div class="member">
+    <img src="https://github.com/Kaleemunnisa/CS691-Spring2025-Team7/raw/main/Assests/snehanjani.jpg" alt="Snehanjani Pati">
+    <h3>Snehanjani Pati</h3>
+    <p><strong>Role</strong>: Team Leader / Firebase Admin / Backend Developer</p>
+    <p><strong>Email</strong>: sp16045n@pace.edu | snehanjanipati123@gmail.com</p>
+  </div>
+</div>
   <section id="team">
     <h2>Team Members</h2>
     <div class="features">
