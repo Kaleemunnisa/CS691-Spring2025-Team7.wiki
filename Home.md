@@ -15,27 +15,27 @@ The application uses **AI moderation** to ensure a safe environment and escalate
 ## Team Members
 
 ### Snehanjani Pati
-![Snehanjani Pati](https://github.com/kaleemunnisa/CS691-Spring2025-Team7/raw/main/Assests/snehanjaniPati.jpg)  
+![Snehanjani Pati](https://github.com/kaleemunnisa/CS691-Spring2025-Team7/raw/Assests/Snehanjani Pati.jpg)  
 **Role**: Team Leader / Firebase Admin / Backend Developer  
 **Email**: sp16045n@pace.edu | snehanjanipati123@gmail.com  
 
 ### Sravya Vemireddy
-![Sravya Vemireddy](https://github.com/kaleemunnisa/CS691-Spring2025-Team7/raw/main/Assests/SravyaVemireddy.jpg)  
+![Sravya Vemireddy](https://github.com/kaleemunnisa/CS691-Spring2025-Team7/raw/Assests/Sravya Vemireddy.jpg)  
 **Role**: Frontend Developer  
 **Email**: sv65573n@pace.edu | vemireddysravya09@gmail.com  
 
 ### Sireesha Gangarapu
-![Sireesha Gangarapu](https://github.com/kaleemunnisa/CS691-Spring2025-Team7/raw/main/Assests/SireeshaGangarapu.jpg)  
+![Sireesha Gangarapu](https://github.com/kaleemunnisa/CS691-Spring2025-Team7/raw/Assests/Sireesha Gangarapu.jpg)  
 **Role**: Backend Developer  
 **Email**: sg48113n@pace.edu | sireeshag2.cs@gmail.com  
 
 ### Pravallika Challa
-![Pravallika Challa](https://github.com/kaleemunnisa/CS691-Spring2025-Team7/raw/main/Assests/PravallikaChalla.jpg)  
+![Pravallika Challa](https://github.com/kaleemunnisa/CS691-Spring2025-Team7/raw/Assests/Pravallika Challa.jpg)  
 **Role**: AI Engineer  
 **Email**: pc94436n@pace.edu | pravallikachalla26@gmail.com  
 
 ### Pavan Ganeshreddy Yeruva
-![Pavan Ganeshreddy Yeruva](https://github.com/kaleemunnisa/CS691-Spring2025-Team7/raw/main/Assests/PavanGaneshreddyYeruva.jpg)  
+![Pavan Ganeshreddy Yeruva](https://github.com/kaleemunnisa/CS691-Spring2025-Team7/raw/Assests/Pavan Ganeshreddy Yeruva.jpg)  
 **Role**: DevOps & Security Engineer  
 **Email**: py40786n@pace.edu | Yeruvapavanganeshms@gmail.com  
 
