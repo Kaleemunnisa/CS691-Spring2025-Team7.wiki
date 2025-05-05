@@ -23,12 +23,20 @@ With **AI moderation**, Lumina maintains safety by escalating high‑risk conver
 
 ## 🛠️ Languages & Tools
 
-| Category                           | Logos                                                                                                                                                                                                                   |
-|------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Programming Languages & Frameworks** | <img src="https://www.w3.org/html/logo/downloads/HTML5_Logo_512.png" width="40"/> <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png" width="40"/> <img src="https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg" width="40"/> <img src="https://nodejs.org/static/images/logos/nodejs-new-pantone-black.svg" width="40"/> <img src="https://www.python.org/static/community_logos/python-logo.png" width="40"/> <img src="https://flask.palletsprojects.com/en/3.1.x/_images/flask-logo.png" width="40"/> |
-| **AI & ML Libraries**              | <img src="https://www.tensorflow.org/images/tf_logo_social.png" width="40"/> <img src="https://upload.wikimedia.org/wikipedia/commons/a/ae/Keras_logo.svg" width="40"/>                                                |
-| **Databases & Authentication**     | <img src="https://firebase.google.com/downloads/brand-guidelines/PNG/logo-logomark.png" width="40"/>                                                                                                                    |
-| **Developer Tools & Platforms**    | <img src="https://code.visualstudio.com/assets/images/code-stable.png" width="40"/> <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" width="40"/> <img src="https://wac-cdn.atlassian.com/dam/jcr:8132020e-1b4b-4f1c-9d2f-6b2e8f8f6f5c/Jira%20Software%20blue.svg" width="40"/> |
+| Category                           | Tool        | Logo                                                                                                 |
+|------------------------------------|-------------|------------------------------------------------------------------------------------------------------|
+| Programming Languages & Frameworks | HTML5       | <img src="https://www.w3.org/html/logo/downloads/HTML5_Logo_512.png" width="40"/>                     |
+| Programming Languages & Frameworks | JavaScript  | <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png" width="40"/>        |
+| Programming Languages & Frameworks | React.js    | <img src="https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg" width="40"/>             |
+| Programming Languages & Frameworks | Node.js     | <img src="https://nodejs.org/static/images/logos/nodejs-new-pantone-black.svg" width="40"/>            |
+| Programming Languages & Frameworks | Python      | <img src="https://www.python.org/static/community_logos/python-logo.png" width="40"/>                 |
+| Programming Languages & Frameworks | Flask       | <img src="https://flask.palletsprojects.com/en/3.1.x/_images/flask-logo.png" width="40"/>              |
+| AI & ML Libraries                  | TensorFlow  | <img src="https://www.tensorflow.org/images/tf_logo_social.png" width="40"/>                         |
+| AI & ML Libraries                  | Keras       | <img src="https://upload.wikimedia.org/wikipedia/commons/a/ae/Keras_logo.svg" width="40"/>              |
+| Databases & Authentication         | Firebase    | <img src="https://firebase.google.com/downloads/brand-guidelines/PNG/logo-logomark.png" width="40"/>   |
+| Developer Tools & Platforms         | VS Code     | <img src="https://code.visualstudio.com/assets/images/code-stable.png" width="40"/>                    |
+| Developer Tools & Platforms         | GitHub      | <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" width="40"/>      |
+| Developer Tools & Platforms         | Jira        | <img src="https://wac-cdn.atlassian.com/dam/jcr:8132020e-1b4b-4f1c-9d2f-6b2e8f8f6f5c/Jira%20Software%20blue.svg" width="40"/> |
 
 ---
 
