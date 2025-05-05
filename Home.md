@@ -43,6 +43,56 @@ The application uses **AI moderation** to ensure a safe environment and escalate
 
 ## Languages and Tools
 
+## 🛠️ Languages and Tools
+
+<details>
+<summary><strong>Programming Languages & Frameworks</strong></summary>
+
+| Tool        | Logo |
+|-------------|------|
+| **HTML5**   | <img src="https://www.w3.org/html/logo/downloads/HTML5_Logo_512.png" width="40"/> |
+| **CSS3**    | <img src="https://upload.wikimedia.org/wikipedia/commons/6/62/CSS3_logo.svg" width="40"/> |
+| **JavaScript** | <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png" width="40"/> |
+| **React.js**   | <img src="https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg" width="40"/> |
+| **Node.js**    | <img src="https://nodejs.org/static/images/logos/nodejs-new-pantone-black.svg" width="40"/> |
+| **Python**     | <img src="https://www.python.org/static/community_logos/python-logo.png" width="40"/> |
+| **Flask**      | <img src="https://flask.palletsprojects.com/en/3.1.x/_images/flask-logo.png" width="40"/> |
+
+</details>
+
+<details>
+<summary><strong>AI & ML Libraries</strong></summary>
+
+| Tool         | Logo |
+|--------------|------|
+| **TensorFlow** | <img src="https://www.tensorflow.org/images/tf_logo_social.png" width="40"/> |
+| **Keras**       | <img src="https://upload.wikimedia.org/wikipedia/commons/a/ae/Keras_logo.svg" width="40"/> |
+
+</details>
+
+<details>
+<summary><strong>Databases & Authentication</strong></summary>
+
+| Tool       | Logo |
+|------------|------|
+| **Firebase** | <img src="https://firebase.google.com/downloads/brand-guidelines/PNG/logo-logomark.png" width="40"/> |
+
+</details>
+
+<details>
+<summary><strong>Developer Tools & Platforms</strong></summary>
+
+| Tool        | Logo |
+|-------------|------|
+| **VS Code**   | <img src="https://code.visualstudio.com/assets/images/code-stable.png" width="40"/> |
+| **GitHub**    | <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" width="40"/> |
+| **Docker**    | <img src="https://www.docker.com/wp-content/uploads/2022/03/vertical-logo-monochromatic.png" width="40"/> |
+| **Jira**      | <img src="https://wac-cdn.atlassian.com/dam/jcr:8132020e-1b4b-4f1c-9d2f-6b2e8f8f6f5c/Jira%20Software%20blue.svg" width="40"/> |
+| **Insomnia**  | <img src="https://insomnia.rest/images/insomnia-logo.svg" width="40"/> |
+| **Figma**     | <img src="https://upload.wikimedia.org/wikipedia/commons/3/33/Figma-logo.svg" width="40"/> |
+
+</details>
+
 ### Programming Languages
 - HTML5, CSS, JavaScript, React, Node.js, Python, Flask
 
