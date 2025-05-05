@@ -1,88 +1,88 @@
-# LUMINA Wiki - Pace University Capstone Project Team 7
+#  LUMINA Wiki - Pace University Capstone Project Team 7
 
-**Live Website**: [Lumina.app](#)  
-**Team Email**: teamlumina2025@gmail.com  
-
----
-
-## Project Description
-Lumina is a **live mental health support network** that connects individuals with trained volunteers and peers in real-time. The platform provides immediate, judgment-free emotional support through chat or voice calls, reducing the need for long wait times or expensive therapy sessions. Lumina is designed for anyone feeling overwhelmed, isolated, or in need of a listening ear—whether they're dealing with stress, anxiety, or loneliness.
-
-The application uses **AI moderation** to ensure a safe environment and escalates high-risk situations to professionals when necessary. By combining human empathy with technology, Lumina aims to make mental health support accessible, immediate, and stigma-free.
+**🔗 Live Website**: [Lumina.app](#)  
+**📧 Team Email**: teamlumina2025@gmail.com  
 
 ---
 
-## Team Members
+##  Project Description
+
+**Lumina** is a **live mental health support network** that connects individuals with trained volunteers and peers in real time. The platform offers immediate, judgment-free emotional support through **chat or voice calls**, reducing long wait times or expensive therapy sessions.
+
+With built-in **AI moderation**, Lumina ensures a safe space by detecting high-risk conversations and escalating them to professionals when necessary. By blending **human empathy and AI**, the goal is to make mental health support **accessible, instant, and stigma-free**.
+
+---
+
+##  Team Members
 
 ### Snehanjani Pati
-![Snehanjani Pati](https://github.com/kaleemunnisa/CS691-Spring2025-Team7/raw/main/Assests/Snehanjani%20Pati.jpg)  
+<img src="https://github.com/kaleemunnisa/CS691-Spring2025-Team7/raw/main/Assests/Snehanjani%20Pati.jpg" width="120"/>  
 **Role**: Team Leader / Firebase Admin / Backend Developer  
-**Email**: sp16045n@pace.edu | snehanjanipati123@gmail.com  
+📧 sp16045n@pace.edu | snehanjanipati123@gmail.com  
 
 ### Sravya Vemireddy
-![Sravya Vemireddy](https://github.com/kaleemunnisa/CS691-Spring2025-Team7/raw/main/Assests/Sravya%20Vemireddy.jpg)  
+<img src="https://github.com/kaleemunnisa/CS691-Spring2025-Team7/raw/main/Assests/Sravya%20Vemireddy.jpg" width="120"/>  
 **Role**: Frontend Developer  
-**Email**: sv65573n@pace.edu | vemireddysravya09@gmail.com  
+📧 sv65573n@pace.edu | vemireddysravya09@gmail.com  
 
 ### Sireesha Gangarapu
-![Sireesha Gangarapu](https://github.com/kaleemunnisa/CS691-Spring2025-Team7/raw/main/Assests/Sireesha%20Gangarapu.jpg)  
+<img src="https://github.com/kaleemunnisa/CS691-Spring2025-Team7/raw/main/Assests/Sireesha%20Gangarapu.jpg" width="120"/>  
 **Role**: Backend Developer  
-**Email**: sg48113n@pace.edu | sireeshag2.cs@gmail.com  
+📧 sg48113n@pace.edu | sireeshag2.cs@gmail.com  
 
 ### Pravallika Challa
-![Pravallika Challa](https://github.com/kaleemunnisa/CS691-Spring2025-Team7/raw/main/Assests/Pravallika%20Challa.jpg)  
+<img src="https://github.com/kaleemunnisa/CS691-Spring2025-Team7/raw/main/Assests/Pravallika%20Challa.jpg" width="120"/>  
 **Role**: AI Engineer  
-**Email**: pc94436n@pace.edu | pravallikachalla26@gmail.com  
+📧 pc94436n@pace.edu | pravallikachalla26@gmail.com  
 
 ### Pavan Ganeshreddy Yeruva
-![Pavan Ganeshreddy Yeruva](https://github.com/kaleemunnisa/CS691-Spring2025-Team7/raw/main/Assests/Pavan%20Ganeshreddy%20Yeruva.jpg)  
+<img src="https://github.com/kaleemunnisa/CS691-Spring2025-Team7/raw/main/Assests/Pavan%20Ganeshreddy%20Yeruva.jpg" width="120"/>  
 **Role**: DevOps & Security Engineer  
-**Email**: py40786n@pace.edu | Yeruvapavanganeshms@gmail.com  
+📧 py40786n@pace.edu | yeruvapavanganeshms@gmail.com  
 
 ---
 
-## Languages and Tools
+##  Languages and Tools
 
-## 🛠️ Languages and Tools
+###  Programming Languages & Frameworks
 
-### 📄 Programming Languages & Frameworks
+- <img src="https://www.w3.org/html/logo/downloads/HTML5_Logo_512.png" width="40"/> **HTML5**
+- <img src="https://upload.wikimedia.org/wikipedia/commons/6/62/CSS3_logo.svg" width="40"/> **CSS3**
+- <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png" width="40"/> **JavaScript**
+- <img src="https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg" width="40"/> **React.js**
+- <img src="https://nodejs.org/static/images/logos/nodejs-new-pantone-black.svg" width="40"/> **Node.js**
+- <img src="https://www.python.org/static/community_logos/python-logo.png" width="40"/> **Python**
+- <img src="https://flask.palletsprojects.com/en/3.1.x/_images/flask-logo.png" width="40"/> **Flask**
 
-- ![HTML5](https://www.w3.org/html/logo/downloads/HTML5_Logo_512.png =40x40) **HTML5**
-- ![CSS3](https://upload.wikimedia.org/wikipedia/commons/6/62/CSS3_logo.svg =40x40) **CSS3**
-- ![JavaScript](https://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png =40x40) **JavaScript**
-- ![React](https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg =40x40) **React.js**
-- ![Node.js](https://nodejs.org/static/images/logos/nodejs-new-pantone-black.svg =40x40) **Node.js**
-- ![Python](https://www.python.org/static/community_logos/python-logo.png =40x40) **Python**
-- ![Flask](https://flask.palletsprojects.com/en/3.1.x/_images/flask-logo.png =40x40) **Flask**
+###  AI & ML Libraries
 
-### 🤖 AI & ML Libraries
+- <img src="https://www.tensorflow.org/images/tf_logo_social.png" width="40"/> **TensorFlow**
+- <img src="https://upload.wikimedia.org/wikipedia/commons/a/ae/Keras_logo.svg" width="40"/> **Keras**
 
-- ![TensorFlow](https://www.tensorflow.org/images/tf_logo_social.png =40x40) **TensorFlow**
-- ![Keras](https://upload.wikimedia.org/wikipedia/commons/a/ae/Keras_logo.svg =40x40) **Keras**
+###  Databases
 
-### 🔐 Databases
+- <img src="https://firebase.google.com/downloads/brand-guidelines/PNG/logo-logomark.png" width="40"/> **Firebase**
 
-- ![Firebase](https://firebase.google.com/downloads/brand-guidelines/PNG/logo-logomark.png =40x40) **Firebase**
+###  Developer Tools
 
-### 🧰 Developer Tools
-
-- ![VS Code](https://code.visualstudio.com/assets/images/code-stable.png =40x40) **VS Code**
-- ![GitHub](https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png =40x40) **GitHub**
-- ![Docker](https://www.docker.com/wp-content/uploads/2022/03/vertical-logo-monochromatic.png =40x40) **Docker**
-- ![Jira](https://wac-cdn.atlassian.com/dam/jcr:8132020e-1b4b-4f1c-9d2f-6b2e8f8f6f5c/Jira%20Software%20blue.svg =40x40) **Jira**
-- ![Insomnia](https://insomnia.rest/images/insomnia-logo.svg =40x40) **Insomnia**
-- ![Figma](https://upload.wikimedia.org/wikipedia/commons/3/33/Figma-logo.svg =40x40) **Figma**
-
-
-## Additional Project Artifacts
-
-### Product Personas
-- **User**: Individuals seeking emotional support.
-- **Volunteer**: Trained individuals providing support.
-- **Admin**: Platform administrators managing operations.
+- <img src="https://code.visualstudio.com/assets/images/code-stable.png" width="40"/> **VS Code**
+- <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" width="40"/> **GitHub**
+- <img src="https://www.docker.com/wp-content/uploads/2022/03/vertical-logo-monochromatic.png" width="40"/> **Docker**
+- <img src="https://wac-cdn.atlassian.com/dam/jcr:8132020e-1b4b-4f1c-9d2f-6b2e8f8f6f5c/Jira%20Software%20blue.svg" width="40"/> **Jira**
+- <img src="https://insomnia.rest/images/insomnia-logo.svg" width="40"/> **Insomnia**
+- <img src="https://upload.wikimedia.org/wikipedia/commons/3/33/Figma-logo.svg" width="40"/> **Figma**
 
 ---
 
-## Footer
+##  Product Personas
+
+- ** User**: Individuals seeking emotional support.
+- ** Volunteer**: Trained individuals offering emotional assistance.
+- ** Admin**: Platform administrators managing operations and safety.
+
+---
+
+##  Footer
+
 © 2025 Lumina. All rights reserved.  
 [Privacy Policy](#) | [Terms of Service](#)
