@@ -124,3 +124,59 @@ Launched an admin portal to manage and review flagged chats with role-based acce
 ### Sprint Plan
 - Finalize admin workflows
 - QA acces
+
+- Stakeholder demo
+
+---
+
+## Sprint 6 – Testing, Feedback Integration & Mobile Support (Apr 10 – Apr 23, 2025) 
+
+### Sprint Goal 
+Conduct usability testing, refine the system, and improve mobile support.
+
+### Progress Summary 
+Improved UX, fixed bugs, and added mobile responsiveness. Adjusted moderation based on feedback.
+
+### Team Assignment 
+- Snehanjani – Feedback tuning
+- Pavan – Performance fixes
+- Sravya – Mobile UI
+- Pravallika – Test case reviews
+- Sireesha – QA & bug triage
+
+### Backlog Highlights 
+- Feedback from testing
+- UI fixes and enhancements
+- Mobile layout optimization
+- Bug fixes
+
+### Sprint Plan 
+- Final test & polish
+- Ensure full mobile support
+- Finalize moderation logic
+
+---
+
+## Sprint 7 – Final Review and Project Wrap-Up (Apr 24 – May 5, 2025) 
+
+### Sprint Goal 
+Polish and deliver a stable final version with all required features.
+
+### Progress Summary 
+Final version deployed with full feature set. Documentation, final presentation, and retrospective completed.
+
+### Team Assignment 
+- All Members – Integration, documentation, bug fixing, final delivery
+
+### 📋 Backlog Highlights
+- Final documentation (User/Admin)
+- Final bug fixes
+- Presentation preparation
+- Code cleanup
+
+### Sprint Plan 
+- Deliver project demo
+- Submit documentation & artifacts
+- Team retrospective
+
+---
