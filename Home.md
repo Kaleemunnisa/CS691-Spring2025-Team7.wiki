@@ -1,21 +1,21 @@
-# 🌟 LUMINA Wiki – Pace University Capstone Project Team 7
+# LUMINA Wiki – Pace University Capstone Project Team 7
 
-**🔗 Live Website**: [Lumina.app](#)  
-**📧 Team Email**: teamlumina2025@gmail.com  
+**Live Website**: [Lumina.app](#)  
+**Team Email**: teamlumina2025@gmail.com  
 
 ---
 
-## 🧠 Project Description
+## Project Description
 
 **Lumina** is a live mental‑health support network connecting individuals with trained volunteers & peers via chat or voice. AI moderation ensures safety and escalates high‑risk cases—making help instant, affordable, and stigma‑free.
 
 ---
 
-## 👥 Team Members
+## Team Members
 
 | Snehanjani Pati                               | Sravya Vemireddy                              | Sireesha Gangarapu                            | Pravallika Challa                             | Pavan Ganeshreddy Yeruva                      |
 |:---------------------------------------------:|:---------------------------------------------:|:---------------------------------------------:|:---------------------------------------------:|:---------------------------------------------:|
-| <img src="https://github.com/kaleemunnisa/CS691-Spring2025-Team7/raw/main/Assests/Snehanjani%20Pati.jpg" width="140"/> <br> **Team Leader, Project Manager, Backend** | <img src="https://github.com/kaleemunnisa/CS691-Spring2025-Team7/raw/main/Assests/Sravya%20Vemireddy.jpg" width="140"/> <br> **Frontend Dev, UI designer** | <img src="https://github.com/kaleemunnisa/CS691-Spring2025-Team7/raw/main/Assests/Sireesha%20Gangarapu.jpg" width="140"/> <br> **Testing & Integration Specialist** | <img src="https://github.com/kaleemunnisa/CS691-Spring2025-Team7/raw/main/Assests/Pravallika%20Challa.jpg" width="140"/> <br> **NLP Researcher ^ Data engineer** | <img src="https://github.com/kaleemunnisa/CS691-Spring2025-Team7/raw/main/Assests/Pavan%20Ganeshreddy%20Yeruva.jpg" width="140"/> <br> **ML Engineer, Lead Backedn Integrator** |
+| <img src="https://github.com/kaleemunnisa/CS691-Spring2025-Team7/raw/main/Assests/Snehanjani%20Pati.jpg" width="140"/> <br> **Team Leader, Project Manager, Backend** | <img src="https://github.com/kaleemunnisa/CS691-Spring2025-Team7/raw/main/Assests/Sravya%20Vemireddy.jpg" width="140"/> <br> **Frontend Dev, UI designer** | <img src="https://github.com/kaleemunnisa/CS691-Spring2025-Team7/raw/main/Assests/Sireesha%20Gangarapu.jpg" width="140"/> <br> **Testing & Integration Specialist** | <img src="https://github.com/kaleemunnisa/CS691-Spring2025-Team7/raw/main/Assests/Pravallika%20Challa.jpg" width="140"/> <br> **NLP Researcher & Data engineer** | <img src="https://github.com/kaleemunnisa/CS691-Spring2025-Team7/raw/main/Assests/Pavan%20Ganeshreddy%20Yeruva.jpg" width="140"/> <br> **ML Engineer, Lead Backedn Integrator** |
 
 ---
 
@@ -29,15 +29,15 @@
 
 ---
 
-## 📦 Product Personas
+## Product Personas
 
-- **🧍‍♀️ User**: Individuals seeking immediate, judgment‑free emotional support.  
-- **🧑‍⚕️ Volunteer**: Trained peer listeners providing empathetic assistance.  
-- **👨‍💼 Admin**: Platform operators ensuring safety, moderation, and analytics.  
+- **User**: Individuals seeking immediate, judgment‑free emotional support.  
+- **Volunteer**: Trained peer listeners providing empathetic assistance.  
+- **Admin**: Platform operators ensuring safety, moderation, and analytics.  
 
 ---
 
-## 📌 Footer
+## Footer
 
 © 2025 Lumina. All rights reserved.  
 [Privacy Policy](#) | [Terms of Service](#)  
