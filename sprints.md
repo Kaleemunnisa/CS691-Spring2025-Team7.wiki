@@ -168,7 +168,7 @@ Final version deployed with full feature set. Documentation, final presentation,
 ### Team Assignment 
 - All Members – Integration, documentation, bug fixing, final delivery
 
-### 📋 Backlog Highlights
+### Backlog Highlights
 - Final documentation (User/Admin)
 - Final bug fixes
 - Presentation preparation
