@@ -105,3 +105,61 @@ def predict(text):
     idx = logits.argmax(1).item()
     conf = torch.softmax(logits, 1).max().item()
     return train_ds.id2label[idx], conf
+
+
+"""
+gpt4_inference.py
+
+Mental Health Classification using OpenAI's GPT-4 API.
+This script classifies input text into one of three mental health categories:
+    - LABEL_0: Stable
+    - LABEL_1: Mild distress
+    - LABEL_2: Severe distress
+"""
+
+import openai
+import os
+
+# Set your OpenAI API key (recommended via environment variable)
+openai.api_key = os.getenv("OPENAI_API_KEY", "your-api-key")  # Replace fallback with "" for production
+
+def gpt4_predict(text: str) -> str:
+    """
+    Classify input mental health text using GPT-4 via OpenAI's API.
+
+    Args:
+        text (str): User input to classify
+
+    Returns:
+        str: One of LABEL_0, LABEL_1, LABEL_2 or "ERROR" if inference fails
+    """
+    # Prompt engineering: instruct GPT-4 to classify based on severity
+    prompt = f"""
+You are a mental health classifier. Classify the following text into one of these categories:
+LABEL_0: Stable
+LABEL_1: Mild distress
+LABEL_2: Severe distress
+
+Text: "{text}"
+Category:"""
+
+    try:
+        # Call GPT-4 using chat format
+        response = openai.ChatCompletion.create(
+            model="gpt-4",
+            messages=[{"role": "user", "content": prompt}],
+            temperature=0.0,
+            max_tokens=10,
+            n=1
+        )
+        category = response.choices[0].message['content'].strip()
+        return category
+    except Exception as e:
+        print("[❌ ERROR] GPT-4 inference failed:", e)
+        return "ERROR"
+
+# Optional: Direct test run
+if __name__ == "__main__":
+    sample_text = "I've been feeling really anxious and overwhelmed for days."
+    label = gpt4_predict(sample_text)
+    print("Predicted Label:", label)
