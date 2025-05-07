@@ -45,7 +45,5 @@ The system also integrates machine learning models (BiLSTM and GPT-4) to classif
 
 ---
 
-## Footer
-
 © 2025 Lumina. All rights reserved.  
 [Privacy Policy](#) | [Terms of Service](#)  
